@@ -1,10 +1,9 @@
-import { SplitText } from "gsap/SplitText";
 import gsap from "gsap";
 import { smoother } from "../Navbar";
 
 export function initialFX() {
   document.body.style.overflowY = "auto";
-  smoother.paused(false);
+  if (smoother) smoother.paused(false);
   document.getElementsByTagName("main")[0].classList.add("main-active");
   gsap.to("body", {
     backgroundColor: "#0a0e17",
@@ -12,15 +11,8 @@ export function initialFX() {
     delay: 1,
   });
 
-  var landingText = new SplitText(
-    [".landing-info h3", ".landing-intro h2", ".landing-intro h1"],
-    {
-      type: "chars,lines",
-      linesClass: "split-line",
-    }
-  );
   gsap.fromTo(
-    landingText.chars,
+    [".landing-info h3", ".landing-intro h2", ".landing-intro h1"],
     { opacity: 0, y: 80, filter: "blur(5px)" },
     {
       opacity: 1,
@@ -28,16 +20,13 @@ export function initialFX() {
       filter: "blur(0px)",
       ease: "power3.inOut",
       y: 0,
-      stagger: 0.025,
+      stagger: 0.1,
       delay: 0.3,
     }
   );
 
-  let TextProps = { type: "chars,lines", linesClass: "split-h2" };
-
-  var landingText2 = new SplitText(".landing-h2-info", TextProps);
   gsap.fromTo(
-    landingText2.chars,
+    ".landing-h2-info",
     { opacity: 0, y: 80, filter: "blur(5px)" },
     {
       opacity: 1,
@@ -45,7 +34,7 @@ export function initialFX() {
       filter: "blur(0px)",
       ease: "power3.inOut",
       y: 0,
-      stagger: 0.025,
+      stagger: 0.1,
       delay: 0.3,
     }
   );
@@ -72,65 +61,39 @@ export function initialFX() {
     }
   );
 
-  var landingText3 = new SplitText(".landing-h2-info-1", TextProps);
-  var landingText4 = new SplitText(".landing-h2-1", TextProps);
-  var landingText5 = new SplitText(".landing-h2-2", TextProps);
-
-  LoopText(landingText2, landingText3);
-  LoopText(landingText4, landingText5);
+  LoopRoles("[class*='landing-role-bg-']");
+  LoopRoles("[class*='landing-role-fg-']");
 }
 
-function LoopText(Text1: SplitText, Text2: SplitText) {
-  var tl = gsap.timeline({ repeat: -1, repeatDelay: 1 });
-  const delay = 4;
-  const delay2 = delay * 2 + 1;
+function LoopRoles(selector: string) {
+  const elements = document.querySelectorAll(selector);
+  if (elements.length === 0) return;
 
-  tl.fromTo(
-    Text2.chars,
-    { opacity: 0, y: 80 },
-    {
+  // Set initial state
+  gsap.set(elements, { opacity: 0, y: 80 });
+
+  var tl = gsap.timeline({ repeat: -1 });
+  const duration = 1.2;
+  const stayTime = 2;
+
+  elements.forEach((el) => {
+    // Show current element
+    tl.to(el, {
       opacity: 1,
-      duration: 1.2,
-      ease: "power3.inOut",
       y: 0,
-      stagger: 0.1,
-      delay: delay,
-    },
-    0
-  )
-    .fromTo(
-      Text1.chars,
-      { y: 80 },
-      {
-        duration: 1.2,
-        ease: "power3.inOut",
-        y: 0,
-        stagger: 0.1,
-        delay: delay2,
-      },
-      1
-    )
-    .fromTo(
-      Text1.chars,
-      { y: 0 },
-      {
-        y: -80,
-        duration: 1.2,
-        ease: "power3.inOut",
-        stagger: 0.1,
-        delay: delay,
-      },
-      0
-    )
-    .to(
-      Text2.chars,
-      {
-        y: -80,
-        duration: 1.2,
-        ease: "power3.inOut",
-        stagger: 0.1,
-        delay: delay2,
-      },
-      1
-    );
+      duration: duration,
+      ease: "power3.inOut"
+    });
+    
+    // Stay for some time
+    tl.to({}, { duration: stayTime });
+
+    // Move out unless it's the last loop of an infinite cycle (though GSAP handles it)
+    tl.to(el, {
+      opacity: 0,
+      y: -80,
+      duration: duration,
+      ease: "power3.inOut"
+    });
+  });
 }

@@ -6,11 +6,20 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am currently co-founder of CallHQ.ai, building real-time voice AI for
-          businesses. I am a technologist at heart with strong business judgment—
-          I enjoy going from product strategy to hands-on engineering. My background
-          spans leadership at Adobe, founding Broki and CallHQ, and shipping
-          full-stack products end to end.
+          AI builder & Creative Digital Marketer with 3+ years of experience, I
+          sit at the intersection of creativity and cutting-edge technology —
+          leveraging 200+ AI tools including Veo3, Claude, ChatGPT, Gemini,
+          Higgsfield, Sora, MidJourney, Predis, etc to craft campaigns that are
+          not just visually stunning but ruthlessly performance-driven. Beyond
+          marketing, I build AI automations, WhatsApp chatbots, n8n workflows,
+          AI agents, and early-stage AI SaaS products that eliminate manual
+          work, cut operational costs, and scale businesses on autopilot. I've
+          grown a YouTube channel from 4K to 25K subscribers in just 4 months
+          organically, achieved 32x ROAS in the health & wellness industry and
+          15x ROAS in beauty & aesthetics, secured the #1 ranking on Google My
+          Business, and helped clients get discovered on ChatGPT, Perplexity,
+          and Gemini through LLM visibility strategies most agencies haven't
+          caught up to yet.
         </p>
       </div>
     </div>

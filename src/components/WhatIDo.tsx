@@ -85,22 +85,19 @@ const WhatIDo = () => {
               </svg>
             </div>
             <div className="what-corner"></div>
-
             <div className="what-content-in">
-              <h3>AI & AUTOMATION</h3>
-              <h4>Workflow Intelligence for Organizations</h4>
+              <h3>AI AGENTS</h3>
+              <h4>Automation Workflows</h4>
               <p>
-                AI specialist helping organizations automate workflows—internal ops
-                and customer-facing—so teams ship faster with less manual work.
+                Developing intelligent autonomous agents for complex business 
+                workflows and routine task automation using n8n and Python.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">LLMs &amp; agents</div>
-                <div className="what-tags">Workflow design</div>
-                <div className="what-tags">RAG &amp; retrieval</div>
-                <div className="what-tags">Evals &amp; guardrails</div>
-                <div className="what-tags">Integrations</div>
-                <div className="what-tags">Product strategy</div>
+                <div className="what-tags">n8n</div>
+                <div className="what-tags">Python</div>
+                <div className="what-tags">CrewAI</div>
+                <div className="what-tags">LangChain</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -124,21 +121,153 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BUILD &amp; SCALE</h3>
-              <h4>Shipping AI in Production</h4>
+              <h3>CHATBOTS</h3>
+              <h4>AI Conversationalists</h4>
               <p>
-                I build the systems behind it: APIs, data, voice/real-time, and
-                full-stack products—production-ready, not slide decks.
+                Custom WhatsApp and Web-based AI chatbots specialized in lead 
+                generation and automated customer support.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">REST &amp; real-time APIs</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">MongoDB</div>
+                <div className="what-tags">WhatsApp API</div>
+                <div className="what-tags">Flowise</div>
+                <div className="what-tags">Voice AI</div>
+              </div>
+              <div className="what-arrow"></div>
+            </div>
+          </div>
+          <div
+            className="what-content what-noTouch"
+            ref={(el) => setRef(el, 2)}
+          >
+            <div className="what-border1">
+              <svg height="100%">
+                <line
+                  x1="0"
+                  y1="100%"
+                  x2="100%"
+                  y2="100%"
+                  stroke="white"
+                  strokeWidth="2"
+                  strokeDasharray="6,6"
+                />
+              </svg>
+            </div>
+            <div className="what-corner"></div>
+            <div className="what-content-in">
+              <h3>SMM</h3>
+              <h4>Social Media Handling</h4>
+              <p>
+                Strategic content planning and end-to-end management of digital 
+                presence across all social platforms to drive engagement.
+              </p>
+              <h5>Skillset & tools</h5>
+              <div className="what-content-flex">
+                <div className="what-tags">Strategy</div>
+                <div className="what-tags">Engagement</div>
+                <div className="what-tags">Scriptwriting</div>
+              </div>
+              <div className="what-arrow"></div>
+            </div>
+          </div>
+          <div
+            className="what-content what-noTouch"
+            ref={(el) => setRef(el, 3)}
+          >
+            <div className="what-border1">
+              <svg height="100%">
+                <line
+                  x1="0"
+                  y1="100%"
+                  x2="100%"
+                  y2="100%"
+                  stroke="white"
+                  strokeWidth="2"
+                  strokeDasharray="6,6"
+                />
+              </svg>
+            </div>
+            <div className="what-corner"></div>
+            <div className="what-content-in">
+              <h3>DEVELOPMENT</h3>
+              <h4>Web & SaaS Proudcts</h4>
+              <p>
+                Crafting high-performance, responsive websites and AI-powered 
+                SaaS products designed to scale businesses.
+              </p>
+              <h5>Skillset & tools</h5>
+              <div className="what-content-flex">
                 <div className="what-tags">React</div>
-                <div className="what-tags">Cloud &amp; infra</div>
+                <div className="what-tags">Next.js</div>
+                <div className="what-tags">Full Stack</div>
+              </div>
+              <div className="what-arrow"></div>
+            </div>
+          </div>
+          <div
+            className="what-content what-noTouch"
+            ref={(el) => setRef(el, 4)}
+          >
+            <div className="what-border1">
+              <svg height="100%">
+                <line
+                  x1="0"
+                  y1="100%"
+                  x2="100%"
+                  y2="100%"
+                  stroke="white"
+                  strokeWidth="2"
+                  strokeDasharray="6,6"
+                />
+              </svg>
+            </div>
+            <div className="what-corner"></div>
+            <div className="what-content-in">
+              <h3>AI SEO</h3>
+              <h4>SEO and GEO Optimization</h4>
+              <p>
+                Dominating Search Engines and Generative Search (ChatGPT, 
+                Perplexity) with advanced LLM visibility strategies.
+              </p>
+              <h5>Skillset & tools</h5>
+              <div className="what-content-flex">
+                <div className="what-tags">GEO</div>
+                <div className="what-tags">LLM Visibility</div>
+                <div className="what-tags">Ranking</div>
+              </div>
+              <div className="what-arrow"></div>
+            </div>
+          </div>
+          <div
+            className="what-content what-noTouch"
+            ref={(el) => setRef(el, 5)}
+          >
+            <div className="what-border1">
+              <svg height="100%">
+                <line
+                  x1="0"
+                  y1="100%"
+                  x2="100%"
+                  y2="100%"
+                  stroke="white"
+                  strokeWidth="2"
+                  strokeDasharray="6,6"
+                />
+              </svg>
+            </div>
+            <div className="what-corner"></div>
+            <div className="what-content-in">
+              <h3>AI CREATIVE</h3>
+              <h4>Content Creation</h4>
+              <p>
+                Scalable production of stunning content leveraging tools 
+                like Veo3, MidJourney, Sora, and Higgsfield.
+              </p>
+              <h5>Skillset & tools</h5>
+              <div className="what-content-flex">
+                <div className="what-tags">Veo3</div>
+                <div className="what-tags">Sora</div>
+                <div className="what-tags">MidJourney</div>
               </div>
               <div className="what-arrow"></div>
             </div>

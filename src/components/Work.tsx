@@ -5,32 +5,32 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "CallHQ",
-    category: "Voice AI Calling Platform",
-    tools: "Voice AI, Calling Automation, CRM Integrations",
-    image: "/images/callhq.png",
-    link: "https://callhq.ai",
+    title: "QNT Sports India",
+    category: "Digital Marketing & UI UX",
+    tools: "Meta Ads, UI/UX Design, Strategy",
+    image: "/images/qnt_site.png",
+    link: "https://www.qntsport.in/",
   },
   {
-    title: "Whatsapp Automation",
-    category: "WABA Application",
-    tools: "WhatsApp Business API, Workflow Automation, Notifications",
-    image: "/images/whatsapp.png",
-    link: "https://whatsapp.callhq.ai",
-  },
-  {
-    title: "Broki",
-    category: "Real Estate Platform for FnB Industry",
-    tools: "Property Discovery, Lead Management, Marketplace Workflows",
-    image: "/images/broki.png",
-    link: "https://broki.in",
-  },
-  {
-    title: "Orrdr.com",
-    category: "Ecommerce Platform and Mobile App",
-    tools: "Ecommerce, Mobile Experience, Order Management",
+    title: "AI Suggest",
+    category: "AI SEO & LLM Visibility",
+    tools: "GEO, AI SEO, Web Performance",
     image: "/images/orrdr.png",
-    link: "https://orrdr.com",
+    link: "https://www.aisuggest.in",
+  },
+  {
+    title: "Flatsfixer",
+    category: "Paid Advertising & ROI",
+    tools: "200+ AI Tools, Lead Generation",
+    image: "/images/whatsapp.png",
+    link: "https://www.flatsfixer.com",
+  },
+  {
+    title: "Spark of Lights",
+    category: "Social Media & SEO",
+    tools: "Content Direction, Instagram SMM",
+    image: "/images/broki.png",
+    link: "https://www.linkedin.com/company/spark-of-lights/",
   },
 ];
 

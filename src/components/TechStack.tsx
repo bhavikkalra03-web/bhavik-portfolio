@@ -13,14 +13,16 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
-  "/images/react2.webp",
-  "/images/next2.webp",
-  "/images/node2.webp",
-  "/images/express.webp",
-  "/images/mongo.webp",
-  "/images/mysql.webp",
-  "/images/typescript.webp",
-  "/images/javascript.webp",
+  "/images/instagram.png",
+  "/images/facebook.png",
+  "/images/linkedin.png",
+  "/images/whatsapp.png",
+  "/images/n8n.png",
+  "/images/meta.png",
+  "/images/python.png",
+  "/images/claude.png",
+  "/images/chatgpt.png",
+  "/images/gemini.png",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 
@@ -168,7 +170,7 @@ const TechStack = () => {
 
   return (
     <div className="techstack">
-      <h2> My Techstack</h2>
+      <h2> MY STACK</h2>
 
       <Canvas
         shadows
